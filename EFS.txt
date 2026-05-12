@@ -1,0 +1,10 @@
+security grp -> ssh(broadcast) , NFS(broadcast)
+two instances different azs wuth the sg above
+efs -> do everythng 
+ssh connect:
+sudo su
+yum install -y amazon-efs-utils
+yum install -y python3-botocore
+sudo mount ( from efs) 
+mkdir efs -> cd efs -> touch hello.txt -> ls
+then go to ec2 -do same and ls
